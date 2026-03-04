@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validação de formulário</title>
+</head>
+<body>
+    <form action="#">
+        <h2>Formulário De Consulta </h2>
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+            
+            <label for="nome">Nome do usuário :</label>
+            <input type="text" id="nome" minlength="3" maxlength="20" pattern="^[a-z]\.[a-z0-9]{3,}$" title="Use o Formato: letra.palavra (ex: g.jacoia1234)"  required>
+
+            <label for="CPF">CPF:</label>
+            <input type="number" id="cpf" min="9" required>
+
+            <label for="tel">Telefone:</label>
+            <input type="tel" id="telefone" pattern="^\d{4}-\d{4$}"  required>
+            
+            <label for="endereco_email">E-mail</label>
+            <input type="email" id="endereco_email" pattern="^[A-Za-z0-9]{1,}+@bigcorp.com$" title="Use @bigcorp.com" required>
+        </fieldset>
+        <fieldset>
+            <legend>Fale Conosco</legend>
+
+            <label for="msg">Comentarios:</label>
+            <textarea type="text" name="Comentarios" id="mensagem" maxlength="200" rows="8" cols="50" required></textarea>
+        </fieldset>
+        <button type="submit">Enviar Comentario</button>
+        <button type="reset">Limpar Formulario</button>
+    </form>
+</body>
+</html>
